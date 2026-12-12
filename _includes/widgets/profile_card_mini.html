@@ -21,8 +21,11 @@
                     </div>
                 </div>
                 <div class="row">
-                    <div class="col text-center h4">
+                    <div class="col text-center h4 mb-1">
                         {{ site.data.profile.primary_name }}
+                        {% if site.data.profile.secondary_name and site.data.profile.secondary_name != "" %}
+                        <div class="small text-muted font-weight-normal mt-1" style="font-size: 0.72em;">{{ site.data.profile.secondary_name }}</div>
+                        {% endif %}
                     </div>
                 </div>
 

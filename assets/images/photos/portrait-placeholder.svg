@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440" width="360" height="440">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="440" rx="14" fill="url(#bg)"/>
+  <rect x="14" y="14" width="332" height="412" rx="10" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+  <circle cx="180" cy="158" r="46" fill="#dbeafe" stroke="#3b82f6" stroke-width="2.5"/>
+  <circle cx="180" cy="144" r="18" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <path d="M148 188 c8 -18 22 -24 32 -24 s24 6 32 24" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="180" y="254" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#1e293b">个人照片预留位</text>
+  <text x="180" y="286" text-anchor="middle" font-family="Consolas, monospace" font-size="13.5" fill="#2563eb">assets/images/photos/portrait.jpg</text>
+  <text x="180" y="316" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" fill="#64748b">替换此路径或在 profile.yml 修改即可</text>
+  <text x="180" y="340" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12.5" fill="#94a3b8">建议比例 3:4 或 1:1</text>
+</svg>

@@ -1,13 +1,11 @@
 pages:
 # NOTE: `name` field must match the `navbar_title` field in the page's front matter to ensure the correct page is highlighted in the navbar.
-#       For example, the `navbar_title` field in `showcase.html` is "Showcase" and the `name` field here should also be "Showcase"
 - name: Home
   url: /
-- name: Home (Layout 2)
-  url: /index_layout2
-- name: Publications
-  url: /publications
-- name: Blog
-  url: /blog
 - name: Showcase
   url: /showcase
+# 后续需要放论文或博客时，去掉下面对应行的 # 即可开启：
+# - name: Publications
+#   url: /publications
+# - name: Blog
+#   url: /blog

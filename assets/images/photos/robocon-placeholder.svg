@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#dcfce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#g2)"/>
+  <rect x="18" y="18" width="604" height="364" rx="12" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="276" y="106" width="88" height="68" rx="10" fill="#d1fae5" stroke="#0f766e" stroke-width="2.5"/>
+  <circle cx="304" cy="130" r="8" fill="#0f766e"/>
+  <path d="M286 164 l22 -22 l16 14 l14 -16 l16 24" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="320" y="222" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#1e293b">照片预留位 02 · RoboCon 赛场实拍</text>
+  <text x="320" y="256" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#0f766e">assets/images/photos/robocon.jpg</text>
+  <text x="320" y="286" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13.5" fill="#64748b">第25届全国大学生机器人大赛 · 仿生足式与武林探秘赛道（建议 16:10）</text>
+</svg>

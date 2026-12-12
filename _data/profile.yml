@@ -1,58 +1,72 @@
-primary_name: "Your Name"
-secondary_name: ""
-navbar_name: "Your Name"
+# =========================================================
+# 之后替换真名只需改下面这 3 行（全站标题、导航栏、个人卡片自动同步）
+# =========================================================
+primary_name: "蒙奇"
+secondary_name: "Hiram"
+navbar_name: "蒙奇 · Hiram"
 
 positions:
-- name: Title or Position
-- name: Affiliation Name
-  logo: /assets/images/badges/MIT_Social_circle.png  # Logo is optional
+- name: 中国科学院自动化所NLPR · 直博生（CASIA NLPR Direct Ph.D.）
+  logo: /assets/images/badges/casia_logo.jpg
+- name: Embodied AI & Generalist Robot Manipulation
+- name: 近期心仪实习地点：北京
 
-
-email: "your@email.com"
-# cv_link: link-to-your-cv-file
-gscholar: xFmQpf4AAAAJ  # This is an example, replace it with your own Google Scholar ID
-github: your_github_id
-twitter: your_twitter_id  # Do not include the '@' symbol
+# === 联系方式（按需替换为你的真实邮箱与主页）===
+email: "menghaichuan2027@ia.ac.cn"
+# cv_link: /assets/cv.pdf
+# gscholar: xxxxxxxxxxxx    # 去掉 # 并填入 Google Scholar ID
+github: HIRAMHC111          # 如需修改或隐藏，可直接改这里或加 # 注释
+# twitter: your_twitter_id
 # linkedin: your-linked-in-id
 # orcid: 0000-0000-0000-0000
 
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    A <a href="https://en.wikipedia.org/wiki/Bicolor_cat" target="_blank">bicolor cat</a> is a cat with white fur combined with fur of some other colour, for example solid black, tabby, or colourpointed.
+    本科就读于<strong>四川大学（985）</strong>，今年保研至<strong>中国科学院自动化所（CASIA）</strong>攻读直博学位。目前博0，正在所内提前进组科研，近几年的科研与实习计划位于<strong>北京</strong>
   </p>
   <p>
-    There are various patterns of a bicolour cat. These range from the Van-patterned (colour on the crown of the head 
-    and the tail only) to a solid colour with a throat locket or medallion. Bicolour coats are found in many cat breeds, 
-    as well as being common in domestic longhair and domestic shorthair cats.
+    我的研究方向为<strong>具身智能（Embodied AI）</strong>与<strong>通用机器人操作</strong>，当前重点复现与探索三个前沿方向：
   </p>
+  <ul class="pl-3 mb-2">
+    <li class="mb-2">
+      <strong>表征学习与世界模型（JEPA / WAM）</strong>：研究融合几何与时空语义先验的潜空间预测与世界-动作建模，以缓解环境、视角与位姿扰动下的策略失效问题；
+    </li>
+    <li class="mb-2">
+      <strong>机器人使用智能体（Robot-Use Agents, RUA）与仿真强化学习</strong>：探索开放权重推理模型结合 3D 感知工具与仿真在线强化学习，减少对大规模人类遥操数据的依赖；
+    </li>
+    <li class="mb-1">
+      <strong>分层具身控制架构</strong>：探索低频高层推理（稀疏目标生成与失败重规划）与高频底层局部控制策略（System 0）的高效协同，以兼顾长程泛化能力与精细物理接触精度。
+    </li>
+  </ul>
 
+# === 个人照片预留位 ===
+# 替换照片：把你的照片放入 assets/images/photos/ 并命名为 portrait.jpg，
+# 然后把下面这行改为 /assets/images/photos/portrait.jpg 即可。
 portrait_url: /assets/images/photos/portrait.jpg
-portrait_caption: >-
-  Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
+# portrait_caption: >-
+  # 个人照片预留位 · 替换为 assets/images/photos/portrait.jpg
 
 education:
-- name: Massachusetts Institute of Technology
-  logo: /assets/images/badges/MIT_Social_circle.png
-  position: >- 
-    Department of Electrical Engineering and Computer Science <br/>
-    Ph.D. Student
-  date: Sep. 2024 - present
-- name: Peking University
-  logo: /assets/images/badges/PKU_red.png
-  position: B.S. in Computer Science
-  date: Sep. 2019 - Jul. 2021
-
-# experience:
-# - name: Peking University
-#   logo: /assets/images/badges/PKU_red.png
-#   position: Research Intern
-#   date: Sep. 2019 - Jul. 2021
+- name: 中国科学院自动化所（CASIA）
+  logo: /assets/images/badges/casia_logo.jpg
+  dept: 具身智能与通用机器人操作
+  position: 直博生（Direct Ph.D.）0年级
+  date: Present
+- name: 四川大学（985）
+  logo: /assets/images/badges/scu_logo.jpg
+  dept: 自动化
+  position: 本科（B.Eng.）
+  date: Undergraduate
 
 awards:
-- name: Award Name 2
-  date: 2024
-- name: Award Name 1 
-  date: 2021
-- name: A quick brown fox jumps over the lazy dog and runs away award
-  date: 2021
+- name: 2025–2026 学年国家奖学金
+  date: "2026"
+- name: 优秀毕业生、优秀学生（若干）
+  date: "本科三年期间"
+- name: 第25届全国大学生机器人大赛 RoboCon 武林探秘赛道 · 国家二等奖
+  date: "2025.09 – 2026.07"
+- name: 第25届全国大学生机器人大赛 RoboCon 仿生足式障碍赛 · 国家二等奖
+  date: "2025.09 – 2026.07"
+- name: 第25届全国大学生机器人大赛 RoboCon 仿生足式任务赛 · 国家二等奖
+  date: "2025.09 – 2026.07"
